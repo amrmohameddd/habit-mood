@@ -1,0 +1,109 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap'); */
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+:root {
+
+  --primary-color: #2A7DE1;
+  --primary-light: #63B3ED;
+  --primary-dark: #005bb0;
+
+  --secondary-color: #48BB78;
+  --secondary-light: #85f6ad;
+  --secondary-dark: #006d3c;
+
+  --tertiary-color: #63B3ED;
+  --tertiary-light: #F0F3FF;
+  --tertiary-dark: #006191;
+
+  --body-bg: #f9f9ff;
+  --container-bg: #ffffff;
+  --overlay-bg: rgba(17, 28, 44, 0.8);
+
+  --text-primary: #111c2c;
+  --text-secondary: #414753;
+  --text-muted: #717784;
+  --text-light: #ffffff;
+
+  --border-color: #c1c6d5;
+  --border-light: #d8e3fa;
+
+  --success-color: #48BB78;
+  --success-light: #E4F2DF;
+  --error-color: #ba1a1a;
+  --error-light: #ffdad6;
+  --info-color: #005bb0;
+  --info-light: #d6e3ff;
+
+  /* UI Elements */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+  text-decoration: none;
+
+  /* font-family: "Cairo", sans-serif; */
+  font-family: 'manrope', sans-serif;
+}
+
+
+
+body {
+  background-color: var(--body-bg);
+  color: var(--text-primary);
+  font-family: 'Manrope', sans-serif;
+  font-size: 1.6rem;
+}
+
+html {
+  font-size: 62.5%;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  scroll-padding-top: 7rem;
+}
+
+a {
+  text-decoration: none;
+  color: var(--primary-color);
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+input[type="search"]::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+
+
+
+
+@media(max-width:991px) {
+  html {
+    font-size: 55%;
+  }
+}
+
+@media(max-width:450px) {
+  html {
+    font-size: 50%;
+  }
+}

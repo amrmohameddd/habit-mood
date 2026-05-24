@@ -1,0 +1,82 @@
+.sensor-dashboard-page {
+  background: linear-gradient(135deg, transparent, transparent);
+}
+
+.sensor-dashboard__title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 2rem;
+}
+
+.sensor-dashboard__info {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.sensor-dashboard__info-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0;
+  font-size: 0.95rem;
+}
+
+.sensor-dashboard__info-item span:first-child {
+  color: var(--text-secondary);
+}
+
+.sensor-dashboard__info-item strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.sensor-dashboard__loading-indicator {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--container-bg);
+  padding: 12px 16px;
+  border-radius: 0.8rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 1200px) {
+  .sensor-dashboard__title {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .sensor-dashboard-page {
+    padding: 1.5rem 1rem !important;
+  }
+
+  .sensor-dashboard__title {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .sensor-dashboard__loading-indicator {
+    bottom: 15px;
+    right: 15px;
+    font-size: 0.85rem;
+  }
+}

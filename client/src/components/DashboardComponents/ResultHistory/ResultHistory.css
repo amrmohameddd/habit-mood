@@ -1,0 +1,42 @@
+.result-history-card {
+    border-radius: 1.1rem;
+}
+
+.result-history-card__link {
+    color: var(--primary-color);
+    font-size: 1.4rem;
+    font-weight: 500;
+}
+
+.result-history-card__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 3.4rem;
+    height: 3.4rem;
+    border-radius: 50%;
+    background-color: rgba(72, 187, 120, 0.16);
+    color: var(--secondary-dark);
+    font-size: 1.7rem;
+    flex-shrink: 0;
+}
+
+.result-history-card__item {
+    padding-bottom: 1.1rem;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.result-history-card__title {
+    font-size: 1.6rem;
+}
+
+.result-history-card__date {
+    color: var(--text-muted);
+    font-size: 1.2rem;
+}
+
+.result-history-card__score {
+    color: var(--secondary-dark);
+    font-size: 1.7rem;
+    font-weight: 600;
+}

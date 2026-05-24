@@ -1,0 +1,64 @@
+.nav-link {
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.nav-link.active {
+    color: var(--primary-color) !important;
+}
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+    bottom: -0.5rem;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background-color: transparent;
+    border-radius: 2px;
+    transition: width 0.3s ease, background-color 0.3s ease;
+    width: 0;
+}
+
+.nav-link.active::after {
+    background-color: var(--primary-color);
+    width: 100%;
+}
+
+.nav-link:hover {
+    color: var(--primary-color) !important;
+
+}
+
+.nav-link:hover::after {
+    background-color: var(--primary-color);
+    width: 100%;
+}
+
+
+
+/* ============== Responsive Design ================ */
+@media (max-width: 768px) {
+    .navbar-links {
+        position: absolute;
+        top: 6rem;
+        right: -50rem;
+        background-color: #fff;
+        border-radius: 1rem 0 0 1rem;
+        border: 1px solid var(--border-color);
+        padding: 2rem 1rem;
+
+        box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+        transition: right 0.3s ease;
+
+
+        flex-direction: column;
+        gap: 1.5rem;
+        align-items: flex-start !important;
+
+    }
+
+    .navbar-links.active {
+        right: 0;
+    }
+}

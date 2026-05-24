@@ -1,0 +1,103 @@
+/* ============== Register Form Inputs ================ */
+.register-input {
+    min-height: 40px;
+    font-size: 1.3rem;
+    border: 1px solid var(--border-color);
+    border-radius: 0.5rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.register-input.form-select {
+    padding-top: 0.35rem;
+    padding-bottom: 0.35rem;
+}
+
+.register-input:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.2rem rgba(0, 74, 173, 0.15);
+}
+
+.register-input.is-invalid {
+    border-color: #dc3545;
+}
+
+.register-input.is-invalid:focus {
+    box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.15);
+}
+
+/* ============== Password Group ================ */
+.register-password-group {
+    display: flex;
+    align-items: center;
+}
+
+.register-password-group .form-control {
+    min-height: 40px;
+    font-size: 1.3rem;
+    border-right: none;
+}
+
+.register-password-group .btn {
+    min-height: 40px;
+    border-left: none;
+    border-color: var(--border-color);
+}
+
+.register-password-group .btn:focus {
+    border-color: var(--primary-color);
+    box-shadow: none;
+}
+
+/* ============== Submit Button ================ */
+.register-submit-btn {
+    min-height: 40px;
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+    transition: all 0.3s ease;
+}
+
+.register-submit-btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 74, 173, 0.2);
+}
+
+.register-submit-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* ============== Form Labels ================ */
+.form-label {
+    color: var(--text-color);
+    margin-bottom: 0.5rem;
+}
+
+.register-form-title {
+    font-size: 2rem;
+}
+
+.register-form-subtitle {
+    font-size: 1rem;
+}
+
+/* ============== Responsive ================ */
+@media (max-width: 768px) {
+    .register-input {
+        font-size: 1.1rem;
+    }
+
+    .register-form-title {
+        font-size: 1.75rem;
+    }
+
+    .register-password-group .form-control {
+        font-size: 1.1rem;
+    }
+
+    .register-submit-btn {
+        font-size: 1rem;
+        padding: 0.65rem 0.9rem;
+    }
+}

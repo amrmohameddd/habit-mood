@@ -1,0 +1,120 @@
+.analysis-result-card {
+    height: 100%;
+    overflow: hidden;
+    border: 1px solid rgba(17, 28, 44, 0.08);
+    border-radius: 1.8rem;
+    background: var(--container-bg);
+    box-shadow: var(--shadow-lg);
+}
+
+.analysis-result-card--loading,
+.analysis-result-card--empty {
+    min-height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.analysis-result-card--empty {
+    padding: 2rem;
+}
+
+.analysis-result-card__empty-state {
+    max-width: 44rem;
+}
+
+.analysis-result-card__empty-icon {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary-color);
+    background: rgba(42, 125, 225, 0.1);
+}
+
+.analysis-result-card__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.8rem 2rem;
+    background: #eef5ff;
+    border-bottom: 1px solid rgba(17, 28, 44, 0.06);
+}
+
+.analysis-result-card__icon {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary-color);
+    background: rgba(42, 125, 225, 0.16);
+    flex: 0 0 auto;
+}
+
+.analysis-result-card__title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.analysis-result-card__subtitle {
+    font-size: 1.4rem;
+    color: var(--text-muted);
+}
+
+.analysis-result-card__body {
+    padding: 2rem;
+}
+
+.analysis-score-card {
+    border-radius: 1.4rem;
+    padding: 2rem;
+    background: #f3f6ff;
+}
+
+.analysis-score-card__label {
+    font-size: 1.5rem;
+    color: var(--text-secondary);
+}
+
+.analysis-result-card__lead-icon,
+.analysis-result-card__roadmap-icon {
+    color: var(--primary-color);
+}
+
+.analysis-result-card__roadmap-title {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    text-transform: uppercase;
+}
+
+.analysis-roadmap-item__icon {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+}
+
+@media (max-width: 991.98px) {
+
+    .analysis-result-card__header,
+    .analysis-result-card__body {
+        padding: 1.6rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .analysis-result-card__header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

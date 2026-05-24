@@ -1,0 +1,62 @@
+.analysis-history-page {
+    min-height: 100vh;
+    background: var(--body-bg);
+}
+
+.analysis-history-header {
+    max-width: 98rem;
+}
+
+.analysis-history-title {
+    font-size: 4.4rem;
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    color: var(--text-primary);
+    margin-bottom: 0.8rem;
+}
+
+.analysis-history-subtitle {
+    font-size: 1.8rem;
+    color: var(--text-secondary);
+}
+
+.analysis-history-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(65rem, 1fr));
+    gap: 2rem;
+}
+
+.analysis-history-empty {
+    border-radius: 1.5rem;
+    border: 1px dashed var(--border-light);
+    background: #f9fbff;
+    padding: 4rem 2rem;
+}
+
+.analysis-history-empty p {
+    font-size: 1.6rem;
+}
+
+@media (max-width: 991.98px) {
+    .analysis-history-title {
+        font-size: 3.4rem;
+    }
+
+    .analysis-history-subtitle {
+        font-size: 1.6rem;
+    }
+
+    .analysis-history-grid {
+        gap: 1.5rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .analysis-history-title {
+        font-size: 3rem;
+    }
+
+    .analysis-history-grid {
+        grid-template-columns: 1fr;
+    }
+}

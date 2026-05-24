@@ -1,0 +1,30 @@
+.activity-chart {
+    border-radius: 1.1rem;
+}
+
+.activity-chart__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 3.6rem;
+    height: 3.6rem;
+    border-radius: 50%;
+    background-color: rgba(72, 187, 120, 0.15);
+    color: var(--secondary-dark);
+    font-size: 1.8rem;
+    flex-shrink: 0;
+}
+
+.activity-chart__badge {
+    background-color: var(--tertiary-light);
+    color: var(--primary-color);
+    font-size: 1.1rem;
+    font-weight: 600;
+    padding: 0.4rem 1rem;
+    border-radius: 2rem;
+}
+
+.activity-chart__container {
+    width: 100%;
+    height: 20rem;
+}

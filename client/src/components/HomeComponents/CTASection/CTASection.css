@@ -1,0 +1,24 @@
+.cta-section {
+    background: linear-gradient(180deg, var(--body-bg) 0%, #ffffff 100%);
+}
+
+.cta-panel {
+    background: var(--primary-dark);
+    border-radius: 1.5rem;
+    box-shadow: var(--shadow-lg);
+}
+
+.cta-title {
+    font-size: clamp(2rem, 2.2vw, 2.8rem);
+}
+
+.cta-text {
+    max-width: 40rem;
+    font-size: 1rem;
+}
+
+@media (max-width: 576px) {
+    .cta-panel {
+        border-radius: 1.25rem;
+    }
+}

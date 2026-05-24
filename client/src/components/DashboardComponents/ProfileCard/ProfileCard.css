@@ -1,0 +1,47 @@
+/* Profile card styles: prefer Bootstrap utilities, use design tokens from App.css */
+.profile-card__header h5 {
+    font-weight: 600;
+    font-size: 2.4rem;
+}
+
+.profile-card__edit {
+    color: var(--primary-color);
+    font-size: 1.6rem;
+}
+
+.profile-card__avatar {
+    width: 90px;
+    height: 90px;
+}
+
+
+.profile-card__name {
+    font-weight: 600;
+    font-size: 2rem;
+}
+
+.profile-card__sub {
+    display: block;
+    margin-top: 0.2rem;
+    color: var(--text-muted);
+    font-size: 1.4rem;
+}
+
+.profile-badges {
+    margin-top: 0.6rem;
+}
+
+.profile-badge {
+    background: var(--tertiary-light);
+    border-radius: 10px;
+    flex: 1 1 0;
+}
+
+.profile-badge .fw-semibold {
+    font-size: 1.8rem;
+    /* ~18px */
+}
+
+.profile-card {
+    border-radius: 0.8rem;
+}

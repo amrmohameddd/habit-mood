@@ -1,0 +1,60 @@
+.hydration-card {
+    border-radius: 1.1rem;
+}
+
+.hydration-card__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 3.6rem;
+    height: 3.6rem;
+    border-radius: 50%;
+    background-color: rgba(42, 125, 225, 0.15);
+    color: var(--primary-color);
+    font-size: 1.8rem;
+}
+
+.hydration-card__metric {
+    font-weight: 700;
+    font-size: 1.4rem;
+    color: var(--primary-color);
+}
+
+.hydration-card__percentage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 7rem;
+}
+
+.hydration-card__percent-value {
+    font-size: 3.2rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    line-height: 1;
+}
+
+.hydration-card__progress {
+    display: flex;
+    flex-grow: 1;
+    margin-bottom: 0.5rem;
+    height: 1.4rem;
+    border-radius: 0.4rem;
+    background-color: rgba(42, 125, 225, 0.15);
+    overflow: hidden;
+}
+
+.hydration-card__progress-bar {
+    background-color: var(--primary-color);
+    border-radius: 0.4rem;
+    transition: width 0.3s ease;
+}
+
+.hydration-card__message {
+    font-size: 1rem;
+    color: var(--text-muted);
+    margin-bottom: 0;
+    line-height: 1.4;
+}

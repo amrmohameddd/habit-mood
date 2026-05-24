@@ -1,0 +1,45 @@
+.login-page {
+    min-height: 100vh;
+    background-color: var(--body-bg);
+}
+
+.login-shell {
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.login-title {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 1rem !important;
+}
+
+.login-subtitle {
+    font-size: 1rem;
+    margin-bottom: 1rem !important;
+}
+
+.login-note {
+    font-size: 0.95rem;
+}
+
+.login-input {
+    min-height: 40px;
+    font-size: 1.3rem;
+}
+
+/* .login-password-group .form-control {
+    min-height: 46px;
+} */
+
+.login-password-toggle {
+    min-width: 52px;
+
+}
+
+.login-submit-btn {
+    min-height: 40px;
+    font-size: 1.3rem;
+}

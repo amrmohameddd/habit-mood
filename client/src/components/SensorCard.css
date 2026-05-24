@@ -1,0 +1,154 @@
+.sensor-card {
+  border: 1px solid var(--border-light);
+  border-radius: 1.2rem;
+  background: var(--container-bg);
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.sensor-card--normal {
+  border-left: 4px solid var(--secondary-color, #27ae60);
+}
+
+.sensor-card--warning {
+  border-left: 4px solid var(--warning-color, #f39c12);
+  background: rgba(243, 156, 18, 0.05);
+}
+
+.sensor-card--error {
+  border-left: 4px solid var(--danger-color, #e74c3c);
+  background: rgba(231, 76, 60, 0.05);
+}
+
+.sensor-card:hover {
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.12) !important;
+  transform: translateY(-2px);
+}
+
+.sensor-card__content {
+  position: relative;
+  z-index: 1;
+}
+
+.sensor-card__header {
+  margin-bottom: 1rem;
+}
+
+.sensor-card__label {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.sensor-card__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary-color, #3498db);
+}
+
+.sensor-card__main {
+  margin-bottom: 1rem;
+}
+
+.sensor-card__value-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.sensor-card__value {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0;
+  line-height: 1;
+}
+
+.sensor-card__unit {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.sensor-card__status-icon {
+  width: 24px;
+  height: 24px;
+  transition: all 0.3s ease;
+}
+
+.sensor-card__status-icon--normal {
+  color: var(--secondary-color, #27ae60);
+}
+
+.sensor-card__status-icon--warning {
+  color: var(--warning-color, #f39c12);
+  animation: pulse-warning 2s infinite;
+}
+
+.sensor-card__status-icon--error {
+  color: var(--danger-color, #e74c3c);
+  animation: pulse-error 2s infinite;
+}
+
+.sensor-card__status-text {
+  margin-top: 1rem;
+}
+
+.sensor-card__status-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  display: inline-block;
+  padding: 0.4rem 0.8rem;
+  border-radius: 0.5rem;
+}
+
+.sensor-card__status-label--normal {
+  background: rgba(39, 174, 96, 0.1);
+  color: var(--secondary-color, #27ae60);
+}
+
+.sensor-card__status-label--warning {
+  background: rgba(243, 156, 18, 0.1);
+  color: var(--warning-color, #f39c12);
+}
+
+.sensor-card__status-label--error {
+  background: rgba(231, 76, 60, 0.1);
+  color: var(--danger-color, #e74c3c);
+}
+
+@keyframes pulse-warning {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+@keyframes pulse-error {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+@media (max-width: 768px) {
+  .sensor-card__value {
+    font-size: 2rem;
+  }
+
+  .sensor-card__label {
+    font-size: 1.1rem;
+  }
+
+  .sensor-card__unit {
+    font-size: 1rem;
+  }
+}

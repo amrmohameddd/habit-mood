@@ -1,0 +1,25 @@
+/* Minimal styles for SleepChart using design tokens */
+.sleep-chart__icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    background: rgba(42, 125, 225, 0.08);
+    color: var(--primary-color);
+    font-size: 1.6rem;
+}
+
+.sleep-chart__avg {
+    font-weight: 700;
+    font-size: 1.4rem;
+}
+
+.sleep-chart {
+    border-radius: 1.1rem;
+    background: var(--container-bg);
+}
+
+@media (max-width: 991.98px) {
+    .sleep-chart__avg {
+        font-size: 1.2rem;
+    }
+}

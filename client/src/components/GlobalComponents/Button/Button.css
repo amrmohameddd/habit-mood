@@ -1,0 +1,51 @@
+.hero-btn {
+    min-width: 13rem;
+    font-weight: 600;
+    border-radius: 0.75rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.hero-btn.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.hero-btn.btn-primary:hover {
+    background-color: var(--primary-dark);
+    border-color: var(--primary-dark);
+}
+
+.hero-btn.btn-outline-primary {
+    color: var(--primary-color);
+    border-color: var(--border-color);
+    background-color: var(--container-bg);
+}
+
+.hero-btn.btn-outline-primary:hover {
+    background-color: var(--primary-light);
+    border-color: var(--primary-light);
+    color: var(--text-light);
+}
+
+.hero-btn.btn-light {
+    background-color: var(--container-bg);
+    border-color: var(--container-bg);
+    color: var(--primary-color);
+}
+
+.hero-btn.btn-light:hover {
+    background-color: var(--body-bg);
+    border-color: var(--body-bg);
+    color: var(--primary-dark);
+}
+
+.hero-btn__icon {
+    display: inline-flex;
+    align-items: center;
+}
+
+@media (max-width: 576px) {
+    .hero-btn {
+        width: 100%;
+    }
+}

@@ -1,0 +1,23 @@
+/* Minimal Footer Styling */
+
+/* Footer Links Hover */
+.text-decoration-none:hover {
+    color: var(--primary-color) !important;
+}
+
+/* Social Links */
+.footer-social-link {
+    transition: color 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-social-link:hover {
+    color: var(--primary-color) !important;
+}
+
+/* Footer sticky behavior */
+footer {
+    margin-top: auto;
+}

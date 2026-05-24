@@ -1,0 +1,40 @@
+.analysis-page {
+    min-height: 100%;
+    background:
+        radial-gradient(circle at top left, rgba(13, 110, 253, 0.08), transparent 28%),
+        radial-gradient(circle at top right, rgba(25, 135, 84, 0.08), transparent 26%),
+        linear-gradient(180deg, #f8fbff 0%, #f4f7fb 100%);
+}
+
+.analysis-page__header {
+    max-width: 98rem;
+}
+
+.analysis-page__title {
+    font-size: 4.4rem;
+    line-height: 1.05;
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    color: var(--text-primary);
+}
+
+.analysis-page__subtitle {
+    font-size: 1.8rem;
+    color: var(--text-secondary);
+}
+
+@media (max-width: 991.98px) {
+    .analysis-page__title {
+        font-size: 3.4rem;
+    }
+
+    .analysis-page__subtitle {
+        font-size: 1.6rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .analysis-page__title {
+        font-size: 3rem;
+    }
+}

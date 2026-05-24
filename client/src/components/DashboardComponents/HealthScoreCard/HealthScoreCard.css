@@ -1,0 +1,70 @@
+.health-score-card {
+    border: 1px solid var(--border-light);
+    border-radius: 1.2rem;
+    background: var(--container-bg);
+    position: relative;
+    overflow: hidden;
+}
+
+.health-score-card::after {
+    content: "";
+    position: absolute;
+    top: -5.5rem;
+    right: -5.5rem;
+    width: 18rem;
+    height: 18rem;
+    border-radius: 50%;
+    background: var(--tertiary-light);
+    opacity: 0.8;
+}
+
+.health-score-card__left,
+.health-score-card__title,
+.health-score-card__desc,
+.health-score-card__pill {
+    position: relative;
+    z-index: 1;
+}
+
+.health-score-card__ring-label {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--text-muted);
+}
+
+.health-score-card__title {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.health-score-card__desc {
+    font-size: 1.5rem;
+    color: var(--text-secondary);
+    max-width: 60ch;
+}
+
+.health-score-card__pill {
+    font-size: 1.4rem;
+    font-weight: 600;
+}
+
+.health-score-card__pill--green {
+    color: var(--secondary-dark);
+    background: var(--secondary-light);
+}
+
+.health-score-card__pill--blue {
+    color: var(--primary-dark);
+    background: var(--info-light);
+}
+
+@media (max-width: 991.98px) {
+    .health-score-card__title {
+        font-size: 2.8rem;
+    }
+
+    .health-score-card__desc {
+        font-size: 1.5rem;
+    }
+}

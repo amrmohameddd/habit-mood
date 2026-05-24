@@ -1,0 +1,202 @@
+.analysis-form-card {
+    height: 100%;
+    padding: 2rem;
+    border: 1px solid rgba(17, 28, 44, 0.08);
+    border-radius: 1.8rem;
+    background: var(--container-bg);
+    box-shadow: var(--shadow-lg);
+}
+
+.analysis-form-card__header {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.analysis-form-card__icon {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary-color);
+    background: rgba(42, 125, 225, 0.1);
+    flex: 0 0 auto;
+}
+
+.analysis-form-card__title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.analysis-form-card__subtitle {
+    font-size: 1.5rem;
+    color: var(--text-muted);
+}
+
+.analysis-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+}
+
+.analysis-form__label {
+    display: block;
+    margin-bottom: 0.6rem;
+    font-size: 1.7rem;
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.analysis-form__control .input-group-text,
+.analysis-form__control .form-control {
+    height: 5rem;
+    font-size: 1.6rem;
+    border-color: var(--border-light);
+}
+
+.analysis-form__control .input-group-text {
+    min-width: 5rem;
+    justify-content: center;
+    background: #f5f7ff;
+    color: var(--text-muted);
+}
+
+.analysis-form__control .form-control {
+    background: #f5f7ff;
+    color: var(--text-primary);
+}
+
+.analysis-form__control .form-control::placeholder {
+    color: var(--text-muted);
+}
+
+.analysis-form__control .form-control:focus {
+    background: #ffffff;
+    box-shadow: none;
+    border-color: var(--primary-color);
+}
+
+.analysis-mood-picker {
+    display: flex;
+    align-items: stretch;
+    gap: 1rem;
+    padding: 1.1rem;
+    border-radius: 1.4rem;
+    border: 1px solid var(--border-light);
+    background: #f7f9ff;
+}
+
+.analysis-mood-picker__button {
+    flex: 1 1 0;
+    min-height: 5.6rem;
+    border: 0;
+    border-radius: 1.1rem;
+    background: transparent;
+    color: var(--text-primary);
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.3rem;
+    transition: 0.2s ease;
+}
+
+.analysis-mood-picker__button:hover {
+    background: rgba(42, 125, 225, 0.06);
+}
+
+.analysis-mood-picker__button.is-active {
+    background: #ffffff;
+    box-shadow: 0 0 0 0.2rem rgba(42, 125, 225, 0.18);
+    color: var(--primary-color);
+}
+
+.analysis-mood-picker__emoji {
+    font-size: 2.3rem;
+    line-height: 1;
+}
+
+.analysis-mood-picker__label {
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.analysis-food-picker {
+    display: flex;
+    gap: 0.8rem;
+}
+
+.analysis-food-picker__button {
+    flex: 1 1 0;
+    min-height: 4.4rem;
+    border-radius: 1rem;
+    border: 1px solid var(--border-light);
+    background: #ffffff;
+    color: var(--text-secondary);
+    font-size: 1.5rem;
+    font-weight: 500;
+    transition: 0.2s ease;
+}
+
+.analysis-food-picker__button:hover {
+    border-color: var(--primary-light);
+    color: var(--primary-color);
+}
+
+.analysis-food-picker__button.is-active {
+    background: var(--primary-color);
+    border-color: var(--primary-color);
+    color: var(--text-light);
+    box-shadow: var(--shadow-sm);
+}
+
+.analysis-form__error {
+    margin-top: 0.5rem;
+    font-size: 1.3rem;
+    color: var(--error-color);
+}
+
+.analysis-form__submit {
+    min-height: 5rem;
+    border-radius: 1rem;
+    font-size: 1.7rem;
+    font-weight: 600;
+    background: var(--primary-color);
+    border-color: var(--primary-color);
+    box-shadow: var(--shadow-md);
+}
+
+.analysis-form__submit:hover,
+.analysis-form__submit:focus {
+    background: var(--primary-dark);
+    border-color: var(--primary-dark);
+}
+
+.analysis-form__submit:disabled {
+    opacity: 0.8;
+}
+
+@media (max-width: 991.98px) {
+    .analysis-form-card {
+        padding: 1.6rem;
+    }
+
+    .analysis-mood-picker {
+        gap: 0.7rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .analysis-form-card__title {
+        font-size: 2rem;
+    }
+
+    .analysis-mood-picker,
+    .analysis-food-picker {
+        flex-direction: column;
+    }
+}

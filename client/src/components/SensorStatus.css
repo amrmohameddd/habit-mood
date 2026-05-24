@@ -1,0 +1,139 @@
+.sensor-status {
+  border: 1px solid var(--border-light);
+  border-radius: 1.2rem;
+  background: var(--container-bg);
+  position: relative;
+  overflow: hidden;
+}
+
+.sensor-status--connected {
+  border-left: 5px solid var(--secondary-color, #27ae60);
+  background: linear-gradient(to right, rgba(39, 174, 96, 0.05), var(--container-bg));
+}
+
+.sensor-status--disconnected {
+  border-left: 5px solid var(--danger-color, #e74c3c);
+  background: linear-gradient(to right, rgba(231, 76, 60, 0.05), var(--container-bg));
+}
+
+.sensor-status__content {
+  position: relative;
+  z-index: 1;
+}
+
+.sensor-status__icon-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.sensor-status__icon {
+  transition: all 0.3s ease;
+}
+
+.sensor-status__icon--connected {
+  color: var(--secondary-color, #27ae60);
+}
+
+.sensor-status__icon--disconnected {
+  color: var(--danger-color, #e74c3c);
+  animation: pulse-disconnect 2s infinite;
+}
+
+@keyframes pulse-disconnect {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+.sensor-status__info {
+  min-width: 0;
+}
+
+.sensor-status__title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.sensor-status__meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.sensor-status__clock-icon {
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.sensor-status__time {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.sensor-status__indicator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.sensor-status__dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.sensor-status__dot--active {
+  background: var(--secondary-color, #27ae60);
+  box-shadow: 0 0 0 3px rgba(39, 174, 96, 0.2);
+  animation: pulse-dot 2s infinite;
+}
+
+.sensor-status__dot--inactive {
+  background: var(--danger-color, #e74c3c);
+  box-shadow: 0 0 0 3px rgba(231, 76, 60, 0.2);
+  animation: pulse-dot-error 2s infinite;
+}
+
+@keyframes pulse-dot {
+  0%, 100% {
+    box-shadow: 0 0 0 3px rgba(39, 174, 96, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 0 6px rgba(39, 174, 96, 0.1);
+  }
+}
+
+@keyframes pulse-dot-error {
+  0%, 100% {
+    box-shadow: 0 0 0 3px rgba(231, 76, 60, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 0 6px rgba(231, 76, 60, 0.1);
+  }
+}
+
+@media (max-width: 768px) {
+  .sensor-status__title {
+    font-size: 1.1rem;
+  }
+
+  .sensor-status__time {
+    font-size: 0.9rem;
+  }
+
+  .sensor-status__icon {
+    width: 24px;
+    height: 24px;
+  }
+}

@@ -1,0 +1,43 @@
+.ai-insights-card {
+    background-color: var(--primary-color);
+    border-radius: 1.1rem;
+}
+
+.ai-insights-card__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.8rem;
+    height: 2.8rem;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+    font-size: 1.6rem;
+    flex-shrink: 0;
+}
+
+.ai-insights-card__text {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    font-weight: 400;
+}
+
+.ai-insights-card__recommendation {
+    background-color: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 0.8rem;
+    padding: 1.2rem;
+    color: #ffffff;
+}
+
+.ai-insights-card__recommendation h6 {
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: #ffffff;
+}
+
+.ai-insights-card__recommendation p {
+    font-size: 1rem;
+    line-height: 1.5;
+    font-weight: 400;
+}

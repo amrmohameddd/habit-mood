@@ -1,0 +1,22 @@
+.home-stats {
+    background-color: var(--tertiary-light);
+    border-top: 1px solid var(--border-light);
+}
+
+.home-stats .col-md-3 {
+    border-right: 1px solid var(--border-light);
+}
+
+.home-stats .col-md-3:last-child {
+    border-right: none;
+}
+
+.home-stats h3 {
+    font-size: 1.6rem;
+}
+
+@media (max-width: 767px) {
+    .home-stats .col-6 {
+        border-right: none;
+    }
+}

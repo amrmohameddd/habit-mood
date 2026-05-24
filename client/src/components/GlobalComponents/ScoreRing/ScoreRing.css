@@ -1,0 +1,126 @@
+.score-ring {
+    --score: 0;
+    --score-color: var(--secondary-dark);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    margin: 0 auto;
+    background: conic-gradient(var(--score-color) calc(var(--score) * 1%), #dbe4f0 0);
+}
+
+.score-ring--low {
+    --score-color: var(--error-color);
+}
+
+.score-ring--medium {
+    --score-color: #f5b301;
+}
+
+.score-ring--high {
+    --score-color: var(--secondary-dark);
+}
+
+.score-ring--result {
+    width: 16rem;
+    height: 16rem;
+}
+
+.score-ring--result .score-ring__inner {
+    width: 12rem;
+    height: 12rem;
+    border-radius: 50%;
+    background: #f8fbff;
+    display: grid;
+    place-items: center;
+    text-align: center;
+}
+
+.score-ring--card {
+    width: 13rem;
+    height: 13rem;
+}
+
+.score-ring--card .score-ring__inner {
+    width: 10rem;
+    height: 10rem;
+    border-radius: 50%;
+    background: var(--container-bg);
+    display: grid;
+    place-items: center;
+    text-align: center;
+}
+
+.score-ring__value {
+    font-size: 3.2rem;
+    font-weight: 800;
+    color: var(--score-color);
+    line-height: 1;
+}
+
+.score-ring--result .score-ring__value {
+    font-size: 4rem;
+}
+
+.score-ring__state {
+    margin-top: 0.4rem;
+    font-size: 1.3rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: var(--score-color);
+}
+
+@media (max-width: 991.98px) {
+    .score-ring--result {
+        width: 14rem;
+        height: 14rem;
+    }
+
+    .score-ring--result .score-ring__inner {
+        width: 10.5rem;
+        height: 10.5rem;
+    }
+
+    .score-ring--card {
+        width: 11rem;
+        height: 11rem;
+    }
+
+    .score-ring--card .score-ring__inner {
+        width: 8.5rem;
+        height: 8.5rem;
+    }
+
+    .score-ring--card .score-ring__value {
+        font-size: 2.6rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .score-ring--result {
+        width: 12.5rem;
+        height: 12.5rem;
+    }
+
+    .score-ring--result .score-ring__inner {
+        width: 9.5rem;
+        height: 9.5rem;
+    }
+
+    .score-ring--result .score-ring__value {
+        font-size: 3.4rem;
+    }
+
+    .score-ring--card {
+        width: 9.5rem;
+        height: 9.5rem;
+    }
+
+    .score-ring--card .score-ring__inner {
+        width: 7.2rem;
+        height: 7.2rem;
+    }
+
+    .score-ring--card .score-ring__value {
+        font-size: 2.2rem;
+    }
+}
